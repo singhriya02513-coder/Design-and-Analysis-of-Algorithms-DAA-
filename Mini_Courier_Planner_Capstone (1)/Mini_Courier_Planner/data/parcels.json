@@ -1,0 +1,112 @@
+{
+  "depot": "Warehouse",
+  "vehicle_capacity": 15,
+  "parcels": [
+    {
+      "id": "P101",
+      "destination": "A",
+      "weight": 5,
+      "deadline": "10:00",
+      "priority": 5,
+      "value": 60
+    },
+    {
+      "id": "P102",
+      "destination": "B",
+      "weight": 4,
+      "deadline": "09:30",
+      "priority": 4,
+      "value": 50
+    },
+    {
+      "id": "P103",
+      "destination": "C",
+      "weight": 7,
+      "deadline": "11:00",
+      "priority": 3,
+      "value": 90
+    },
+    {
+      "id": "P104",
+      "destination": "D",
+      "weight": 3,
+      "deadline": "09:00",
+      "priority": 5,
+      "value": 40
+    },
+    {
+      "id": "P105",
+      "destination": "E",
+      "weight": 6,
+      "deadline": "12:00",
+      "priority": 2,
+      "value": 55
+    },
+    {
+      "id": "P106",
+      "destination": "F",
+      "weight": 2,
+      "deadline": "10:30",
+      "priority": 4,
+      "value": 25
+    }
+  ],
+  "graph": {
+    "Warehouse": {
+      "A": 4,
+      "B": 6,
+      "C": 10,
+      "D": 8,
+      "E": 12,
+      "F": 7
+    },
+    "A": {
+      "Warehouse": 4,
+      "B": 2,
+      "C": 8,
+      "D": 4,
+      "E": 9,
+      "F": 6
+    },
+    "B": {
+      "Warehouse": 6,
+      "A": 2,
+      "C": 3,
+      "D": 5,
+      "E": 7,
+      "F": 4
+    },
+    "C": {
+      "Warehouse": 10,
+      "A": 8,
+      "B": 3,
+      "D": 7,
+      "E": 4,
+      "F": 5
+    },
+    "D": {
+      "Warehouse": 8,
+      "A": 4,
+      "B": 5,
+      "C": 7,
+      "E": 6,
+      "F": 3
+    },
+    "E": {
+      "Warehouse": 12,
+      "A": 9,
+      "B": 7,
+      "C": 4,
+      "D": 6,
+      "F": 2
+    },
+    "F": {
+      "Warehouse": 7,
+      "A": 6,
+      "B": 4,
+      "C": 5,
+      "D": 3,
+      "E": 2
+    }
+  }
+}

@@ -1,0 +1,40 @@
+
+==============================================================
+                 MINI-COURIER PLANNER
+==============================================================
+
+1) PARCEL PRIORITIZATION — MERGE SORT
+P104  | Destination: D  | Priority: 5 | Deadline: 09:00
+P101  | Destination: A  | Priority: 5 | Deadline: 10:00
+P102  | Destination: B  | Priority: 4 | Deadline: 09:30
+P106  | Destination: F  | Priority: 4 | Deadline: 10:30
+P103  | Destination: C  | Priority: 3 | Deadline: 11:00
+P105  | Destination: E  | Priority: 2 | Deadline: 12:00
+
+2) OPTIMAL PACKING — 0/1 KNAPSACK DP
+Vehicle capacity: 15 kg
+P104  -> D  |  3 kg | value 40
+P101  -> A  |  5 kg | value 60
+P103  -> C  |  7 kg | value 90
+Total load: 15/15 kg
+Total selected value: 190
+
+3) DELIVERY ROUTE — DIJKSTRA + NEAREST NEIGHBOUR
+Visit order: Warehouse -> A -> D -> C
+  Warehouse -> A (4 km)
+  A -> D (4 km)
+  D -> C (7 km)
+Total route distance: 15 km
+
+4) ALGORITHM RUNTIME
+Merge Sort Seconds      : 0.00001397 seconds
+Knapsack Seconds        : 0.00002073 seconds
+Route Seconds           : 0.00005068 seconds
+
+5) SUMMARY
+Parcels received: 6
+Parcels selected: 3
+Vehicle load: 15/15 kg
+Delivery stops: 3
+Estimated route: 15 km
+==============================================================

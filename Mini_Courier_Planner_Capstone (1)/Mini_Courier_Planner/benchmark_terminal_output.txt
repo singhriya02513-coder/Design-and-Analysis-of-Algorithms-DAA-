@@ -1,0 +1,10 @@
+Parcels | Merge Sort (s) | Knapsack DP (s)
+-------------------------------------------------
+     10 |     0.00001231 |     0.00005693
+     50 |     0.00007750 |     0.00048626
+    100 |     0.00017387 |     0.00056812
+    200 |     0.00036416 |     0.00110622
+    400 |     0.00081461 |     0.00236347
+
+Chart saved to: /mnt/data/Mini_Courier_Planner/charts/runtime_comparison.png
+CSV saved to: /mnt/data/Mini_Courier_Planner/benchmark_results.csv
